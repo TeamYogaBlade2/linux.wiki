@@ -6,7 +6,7 @@ git clone https://github.com/TeamYogaBlade2/linux
 cd linux
 export ARCH=arm
 export CROSS_COMPILE=arm-none-eabi-
-make yoga-tablet-10_defconfig
+make yoga-tablet-10-wifi_defconfig
 make
 ```
 
