@@ -7,4 +7,25 @@
 |  P  | Partial |
 | N/A | Unknown, not checked. You can check it and report via issue(s) |
 
-### b8000-f
+### SoC
+
+| feature | state | info |
+| ------- | ----- | ---- |
+| CPU     |   P   | |
+| UART    |   Y   | |
+| Storage |   N   | |
+| USB     |   N   | |
+| Display |   N   | |
+| GPU     |   N   | |
+| Pinctrl |   N   | |
+| I²C     |   N   | |
+| Audio   |   N   | |
+| Video   |   N   | |
+| Thermal |   N   | |
+| Modem   |   N   | |
+| Camera  |   N   | |
+| Suspend |   N   | |
+
+### Boards
+
+#### b8000-f
