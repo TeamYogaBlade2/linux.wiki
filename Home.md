@@ -12,6 +12,10 @@
 | feature   | state | info |
 | --------- | ----- | ---- |
 | CPU       |   P   | Minimal support |
+| Timer     |   Y   | Mainline |
+| IRQ       |   Y   | Mainline |
+| GIC       |   Y   | Mainline |
+| Watchdog  |   Y   | Mainline |
 | UART      |   Y   | Mainline |
 | Storage   |   N   | The same driver will probably be used for the eMMC and SD card. rawnand may be supported (`drivers/mtd/nand/raw/Kconfig#L340`) |
 | USB       |   N   | Based on MUSB |
