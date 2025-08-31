@@ -13,7 +13,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 
 | feature     | state | info |
 | ----------- | ----- | ---- |
-| CPU         |   P   | Minimal support. pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
+| CPU         |   P   | Minimal support. cache? pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
 | Timer       |   Y   | Mainline |
 | IRQ         |   Y   | Mainline |
 | GIC         |   Y   | Mainline |
@@ -35,7 +35,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GPS         |   N   | |
 | Camera      |   N   | |
 | Suspend     |   N   | |
-| Clock       |   P   | using fixed-clock |
+| Clock       |   P   | using fixed-clock. check `dev/v6.16/mt6589-clock` branch |
 | SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
 | DMA         |   N   | |
 | Battery     |   N   | |
