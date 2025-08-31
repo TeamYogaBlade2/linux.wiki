@@ -11,9 +11,9 @@
 
 config: `arch/arm/configs/lenovo-blade_defconfig`
 
-| feature   | state | info |
+| feature     | state | info |
 | ----------- | ----- | ---- |
-| CPU         |   P   | Minimal support |
+| CPU         |   P   | Minimal support. pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
 | Timer       |   Y   | Mainline |
 | IRQ         |   Y   | Mainline |
 | GIC         |   Y   | Mainline |
