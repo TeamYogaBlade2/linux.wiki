@@ -44,6 +44,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 ### Boards
 
 The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
+Also, LittleKernel probably doesn't support Device Tree.
 Please wait for the U-Boot port to be completed.
 
 #### b8000-f
