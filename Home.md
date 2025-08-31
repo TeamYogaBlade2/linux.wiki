@@ -1,4 +1,4 @@
-## Current status
+## Porting progress
 
 | str | state |
 | --- | ----- |
@@ -7,7 +7,7 @@
 |  P  | Partial |
 | N/A | Unknown, not checked. You can check it and report via issue(s) |
 
-### Porting progress
+### Kernel
 
 config: `arch/arm/configs/lenovo-blade_defconfig`
 
@@ -39,6 +39,9 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | DMA       |   N   | |
 
 ### Boards
+
+The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
+Please wait for the U-Boot port to be completed.
 
 #### b8000-f
 
