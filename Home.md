@@ -21,7 +21,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | UART        |   Y   | Mainline |
 | Storage     |   N   | The same driver will probably be used for the eMMC and SD card. rawnand may be supported (`drivers/mtd/nand/raw/Kconfig#L340`) |
 | USB         |   N   | Based on MUSB |
-| Display     |   P   | Simple-framebuffer |
+| Display     |   P   | Simple-framebuffer works. backlight is broken. |
 | Touchscreen |   N   | |
 | GPU         |   N   | Worst PowerVR SGX5 |
 | Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek%2Cmt65xx-pinctrl.yaml`) |
