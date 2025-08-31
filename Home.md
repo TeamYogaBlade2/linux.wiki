@@ -40,6 +40,8 @@
 
 #### b8000-f
 
+Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
+
 `P`
 
 #### b8000-h
