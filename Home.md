@@ -9,6 +9,8 @@
 
 ### Porting progress
 
+config: `arch/arm/configs/lenovo-blade_defconfig`
+
 | feature   | state | info |
 | --------- | ----- | ---- |
 | CPU       |   P   | Minimal support |
