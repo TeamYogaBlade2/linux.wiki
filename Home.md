@@ -29,7 +29,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Audio       |   N   | |
 | Video       |   N   | The video accelerator is independent of GPU |
 | Thermal     |   N   | |
-| Wi-Fi       |   N   | |
+| Wi-Fi       |   N   | MT6628 |
 | Bluetooth   |   N   | |
 | Modem       |   N   | akku can't test it |
 | GPS         |   N   | |
