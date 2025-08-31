@@ -35,7 +35,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GPS         |   N   | |
 | Camera      |   N   | |
 | Suspend     |   N   | |
-| Clock       |   P   | using fixed-clock. check `dev/v6.16/mt6589-clock` branch |
+| Clock       |   P   | using fixed-clock. check https://github.com/TeamYogaBlade2/linux/pull/1 |
 | SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
 | DMA         |   N   | |
 | Battery     |   N   | |
