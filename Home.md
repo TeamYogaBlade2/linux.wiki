@@ -39,7 +39,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
 | DMA         |   N   | |
 | Battery     |   N   | |
-| Sensors     |   N   | Accelerometer etc... |
+| Sensors     |   N   | Accelerometer, Thermal etc... |
 
 ### Boards
 
