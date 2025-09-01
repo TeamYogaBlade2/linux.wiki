@@ -40,6 +40,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | DMA         |   N   | |
 | Battery     |   N   | |
 | Sensors     |   N   | Accelerometer, Thermal etc... |
+| GPIO        |   N   | |
+| LED         |   N   | |
 
 ### Boards
 
