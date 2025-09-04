@@ -35,7 +35,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GPS         |   N   | |
 | Camera      |   N   | |
 | Suspend     |   N   | |
-| Clock       |   P   | using fixed-clock. check https://github.com/TeamYogaBlade2/linux/pull/1 |
+| Clock       |   P   | using fixed-clock. check https://github.com/TeamYogaBlade2/linux/pull/1 . It also appears to be almost compatible with the MT2701 clock. (base addr: 0xf0000000? check downstream mt_clkmgr.h) |
 | SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
 | DMA         |   N   | |
 | Battery     |   N   | |
