@@ -12,3 +12,12 @@ cat arch/arm/boot/zImage arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.
 ```
 
 You may like `make -j10`.
+
+## Device Tree
+
+The stock bootloader (lk) probably doesn't have Device Tree support.
+So, `lenovo-blade_defconfig` uses `CONFIG_ARM_APPENDED_DTB`.
+
+**Once you've built the kernel, you must always add dtb to the end of zImage.**
+
+Otherwise, the kernel might mistake the garbage data for Device Tree.
