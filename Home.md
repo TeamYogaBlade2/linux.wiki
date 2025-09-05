@@ -37,7 +37,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Suspend     |   N   | |
 | Clock       |   P   | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
 | SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
-| DMA         |   N   | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
+| DMA         |   N   | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery     |   N   | |
 | Sensors     |   N   | Accelerometer, Thermal etc... |
 | GPIO        |   N   | |
