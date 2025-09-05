@@ -20,7 +20,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Watchdog    |   Y   | Mainline |
 | UART        |   Y   | Mainline |
 | Storage     |   N   | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` |
-| USB         |   N   | Based on MUSB |
+| USB         |   N   | Based on MUSB, `drivers/usb/musb/mediatek.c` |
 | Display     |   P   | Simple-framebuffer works. backlight is broken. |
 | Touchscreen |   N   | |
 | GPU         |   N   | Worst PowerVR SGX5 |
