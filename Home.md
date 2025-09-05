@@ -19,7 +19,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GIC         |   Y   | Mainline |
 | Watchdog    |   Y   | Mainline |
 | UART        |   Y   | Mainline |
-| Storage     |   N   | The same driver will probably be used for the eMMC and SD card. rawnand may be supported (`drivers/mtd/nand/raw/Kconfig#L340`) |
+| Storage     |   N   | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` |
 | USB         |   N   | Based on MUSB |
 | Display     |   P   | Simple-framebuffer works. backlight is broken. |
 | Touchscreen |   N   | |
