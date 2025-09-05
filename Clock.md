@@ -1,7 +1,0 @@
-## topckgen
-
-## infracfg
-
-## pericfg
-
-## apmixedsys
