@@ -25,7 +25,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Touchscreen |   N   | |
 | GPU         |   N   | Worst PowerVR SGX5 |
 | Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
-| I²C         |   N   | Mainline support for MT65xx is available? (`drivers/i2c/busses/i2c-mt65xx.c`) |
+| GPIO        |   N   | |
+| I²C         |   N   | Mainline support for MT65xx is available? (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/7 |
 | Audio       |   N   | |
 | Video       |   N   | The video accelerator is independent of GPU |
 | Thermal     |   N   | |
@@ -36,11 +37,10 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Camera      |   N   | |
 | Suspend     |   N   | |
 | Clock       |   P   | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) |
+| SPI         |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | DMA         |   N   | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery     |   N   | |
 | Sensors     |   N   | Accelerometer, Thermal etc... |
-| GPIO        |   N   | |
 | LED         |   N   | |
 
 ### Boards
