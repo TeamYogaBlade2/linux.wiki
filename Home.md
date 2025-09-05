@@ -19,12 +19,12 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GIC         |   Y   | Mainline |
 | Watchdog    |   Y   | Mainline |
 | UART        |   Y   | Mainline |
-| Storage     |   N   | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` |
-| USB         |   N   | Based on MUSB, `drivers/usb/musb/mediatek.c` |
+| Storage     |   N   | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| USB         |   N   | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | Display     |   P   | Simple-framebuffer works. backlight is broken. |
 | Touchscreen |   N   | |
 | GPU         |   N   | Worst PowerVR SGX5 |
-| Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek%2Cmt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
+| Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | I²C         |   N   | Mainline support for MT65xx is available? (`drivers/i2c/busses/i2c-mt65xx.c`) |
 | Audio       |   N   | |
 | Video       |   N   | The video accelerator is independent of GPU |
