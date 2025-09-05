@@ -24,7 +24,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Display     |   P   | Simple-framebuffer works. backlight is broken. |
 | Touchscreen |   N   | |
 | GPU         |   N   | Worst PowerVR SGX5 |
-| Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek%2Cmt65xx-pinctrl.yaml`) |
+| Pinctrl     |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek%2Cmt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | I²C         |   N   | Mainline support for MT65xx is available? (`drivers/i2c/busses/i2c-mt65xx.c`) |
 | Audio       |   N   | |
 | Video       |   N   | The video accelerator is independent of GPU |
