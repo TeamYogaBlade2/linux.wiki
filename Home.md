@@ -46,6 +46,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 
 all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/mt_devs.c
 
+`mediatek/custom/lenovo89_tb_x8_jb2/kernel/core/src/board-custom.h`
+
 ### Boards
 
 The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
