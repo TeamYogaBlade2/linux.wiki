@@ -43,6 +43,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Sensors         |   N   | Accelerometer, Thermal etc... |
 | LED             |   N   | |
 | Real Time Clock |   N   | |
+| Vibrator        |   N   | |
 
 all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/mt_devs.c
 
