@@ -49,6 +49,8 @@ all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jell
 
 `mediatek/custom/lenovo89_tb_x8_jb2/kernel/core/src/board-custom.h`
 
+https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/core.c
+
 IO memory starts from `0x10000000`.
 https://github.com/TeamYogaBlade2/linux/issues/2#issuecomment-3264247659
 
