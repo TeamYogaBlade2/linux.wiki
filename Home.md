@@ -54,7 +54,7 @@ https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob
 IO memory starts from `0x10000000`.
 https://github.com/TeamYogaBlade2/linux/issues/2#issuecomment-3264247659
 
-irqs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/include/mach/mt_irq.h#L24
+irqs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/include/mach/mt_irq.h
 
 ### Boards
 
