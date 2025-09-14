@@ -56,7 +56,10 @@ https://github.com/TeamYogaBlade2/linux/issues/2#issuecomment-3264247659
 
 irqs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/include/mach/mt_irq.h
 
-Previous research: https://gitlab.com/vinibali/linux/-/issues/1
+Previous research:
+
+- https://gitlab.com/vinibali/linux/-/issues/1
+- https://github.com/arzam16/empty-sixty-five
 
 ### Boards
 
