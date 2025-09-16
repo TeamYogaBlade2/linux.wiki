@@ -11,39 +11,40 @@
 
 config: `arch/arm/configs/lenovo-blade_defconfig`
 
-| feature         | state | info | dev |
-| --------------- | ----- | ---- | ------- |
-| CPU             |   P   | Minimal support. cache? pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
-| Timer           |   Y   | Mainline |
-| IRQ             |   Y   | Mainline |
-| GIC             |   Y   | Mainline |
-| Watchdog        |   Y   | Mainline |
-| UART            |   Y   | Mainline |
-| Storage         |   N   | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB             |   N   | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
-| Display         |   P   | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
+| feature         | state | driver | info | dev |
+| --------------- | ----- | ------ | ---- | ------- |
+| CPU             |   P   | | Minimal support. cache? pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
+| Timer           |   Y   | | Mainline |
+| IRQ             |   Y   | | Mainline |
+| GIC             |   Y   | | Mainline |
+| Watchdog        |   Y   | | Mainline |
+| UART            |   Y   | | Mainline |
+| Storage         |   N   | | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| USB             |   N   | | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| Display         |   P   | | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
 | Touchscreen     |   N   | |
-| GPU             |   N   | Worst PowerVR SGX5 |
-| Pinctrl         |   N   | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
+| GPU             |   N   | | Worst PowerVR SGX5 |
+| Pinctrl         |   N   | | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | GPIO            |   N   | |
-| I²C             |   N   | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
+| I²C             |   N   | | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
 | Audio           |   N   | |
-| Video           |   N   | The video accelerator is independent of GPU |
+| Video           |   N   | | The video accelerator is independent of GPU |
 | Thermal         |   N   | |
-| Wi-Fi           |   N   | MT6628 |
+| Wi-Fi           |   N   | | MT6628 |
 | Bluetooth       |   N   | |
-| Modem           |   N   | akku can't test it |
+| Modem           |   N   | | akku can't test it |
 | GPS             |   N   | |
 | Camera          |   N   | |
 | Suspend         |   N   | |
-| Clock           |   P   | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| SPI             |   N   | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
-| DMA             |   N   | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
+| Clock           |   P   | | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
+| SPI             |   N   | | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
+| DMA             |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery         |   N   | |
-| Sensors         |   N   | Accelerometer, Thermal etc... |
+| Sensors         |   N   | | Accelerometer, Thermal etc... |
 | LED             |   N   | |
 | Real Time Clock |   N   | |
 | Vibrator        |   N   | |
+| IOMMU (M4U)     |   N   | |
 
 all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/mt_devs.c
 
