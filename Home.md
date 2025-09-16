@@ -52,6 +52,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Vibrator         |   N   | |
 | IOMMU (M4U)      |   N   | | `drivers/iommu/mtk_iommu_v1.c` |
 
+table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
+
 all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/mt_devs.c
 
 `mediatek/custom/lenovo89_tb_x8_jb2/kernel/core/src/board-custom.h`
