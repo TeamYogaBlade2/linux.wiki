@@ -40,9 +40,9 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Camera           |   N   | |
 | Suspend          |   N   | |
 | Clock            |   P   | `fixed-clock` | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| Clock - topckgen |   N   | `mediatek,mt6589-topckgen` | Downstream: `TORGPU` |
-| Clock - infracfg |   N   | `mediatek,mt6589-infracfg` |
-| Clock - pericfg  |   N   | `mediatek,mt6589-pericfg` |
+| Clock - topckgen |   N   | `mediatek,mt6589-topckgen`(dev/v6.16/mt6589-clock) | Downstream: `TORGPU` |
+| Clock - infracfg |   N   | `mediatek,mt6589-infracfg`(dev/v6.16/mt6589-clock) |
+| Clock - pericfg  |   N   | `mediatek,mt6589-pericfg`(dev/v6.16/mt6589-clock) |
 | SPI              |   N   | `mediatek,mt6589-spi`  | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | DMA              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery          |   N   | |
