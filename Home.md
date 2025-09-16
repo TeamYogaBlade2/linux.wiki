@@ -27,7 +27,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Storage          |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
 | USB              |   N   | `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | GPU              |   N   | | Worst PowerVR SGX5 |
-| Pinctrl          |   N   | `mediatek,mt6589-pinctrl` | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
+| Pinctrl          |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | GPIO             |   N   | |
 | I²C              |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
 | Audio            |   N   | |
