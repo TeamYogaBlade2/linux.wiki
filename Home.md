@@ -7,21 +7,25 @@
 |  P  | Partial |
 | N/A | Unknown, not checked. You can check it and report via issue(s) |
 
-### Kernel
+### SoC
 
 config: `arch/arm/configs/lenovo-blade_defconfig`
 
 | feature         | state | driver | info | dev |
-| --------------- | ----- | ------ | ---- | ------- |
-| CPU             |   P   | | Minimal support. cache? pmOS: SMP (bring up secondary CPU cores), CPU frequency scaling, CPUidle |
-| Timer           |   Y   | | Mainline |
-| IRQ             |   Y   | | Mainline |
-| GIC             |   Y   | | Mainline |
-| Watchdog        |   Y   | | Mainline |
-| UART            |   Y   | | Mainline |
+| --------------- | ----- | ------ | ---- | --- |
+| SoC Base        |   Y   | `mediatek,mt6589` | Mainline |
+| CPU             |   P   | --- |
+| CPU - Core      |   Y   | `arm,cortex-a7` | Mainline |
+| CPU - SMP       |   Y   | `mediatek,mt6589-smp` | Mainline |
+| CPU - frequency |   N   |
+| CPU - CPUidle   |   N   |
+| Timer           |   Y   | `mediatek,mt6577-timer` | Mainline |
+| IRQ             |   Y   | ~~`mediatek,mt6589-sysirq`,~~ `mediatek,mt6577-sysirq` | Mainline |
+| GIC             |   Y   | `arm,cortex-a7-gic` | Mainline |
+| Watchdog        |   Y   | `mediatek,mt6589-wdt` | Mainline |
+| UART            |   Y   | `mediatek,mt6577-uart` | Mainline |
 | Storage         |   N   | | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
 | USB             |   N   | | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
-| Display         |   P   | | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
 | GPU             |   N   | | Worst PowerVR SGX5 |
 | Pinctrl         |   N   | | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | GPIO            |   N   | |
@@ -61,7 +65,7 @@ Previous research:
 - https://gitlab.com/vinibali/linux/-/issues/1
 - https://github.com/arzam16/empty-sixty-five
 
-### Boards
+### Board
 
 The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
 Also, LittleKernel probably doesn't support Device Tree.
@@ -74,7 +78,8 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 `P`
 
 | feature         | state | driver | info | dev |
-| --------------- | ----- | ------ | ---- | ------- |
+| --------------- | ----- | ------ | ---- | --- |
+| Display         |   P   | `simple-framebuffer` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
 | Touchscreen     |   N   | |
 
 #### b8000-h
