@@ -25,7 +25,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Watchdog         |   Y   | `mediatek,mt6589-wdt` | Mainline |
 | UART             |   Y   | `mediatek,mt6577-uart` | Mainline |
 | Storage          |   N   | | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB              |   N   | | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| USB              |   N   | `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | GPU              |   N   | | Worst PowerVR SGX5 |
 | Pinctrl          |   N   | | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | GPIO             |   N   | |
