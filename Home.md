@@ -40,7 +40,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Camera           |   N   | |
 | Suspend          |   N   | |
 | Clock            |   P   | `fixed-clock` | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| Clock - topckgen |   N   | Downstream: `TORGPU` |
+| Clock - topckgen |   N   | | Downstream: `TORGPU` |
 | Clock - infracfg |   N   |
 | Clock - pericfg  |   N   |
 | SPI              |   N   | | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
