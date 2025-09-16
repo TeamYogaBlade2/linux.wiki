@@ -91,10 +91,6 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 
 `N/A`
 
-#### b6000-f
-
-`N/A`
-
 #### b6000-f, b6000-h
 
 `N/A`
