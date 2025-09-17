@@ -11,46 +11,47 @@
 
 config: `arch/arm/configs/lenovo-blade_defconfig`
 
-| feature          | state | driver | info | dev |
-| ---------------- | ----- | ------ | ---- | --- |
-| SoC Base         |   Y   | `mediatek,mt6589` | Mainline |
-| CPU              |   P   | --- |
-| CPU - Core       |   Y   | `arm,cortex-a7` | Mainline |
-| CPU - SMP        |   Y   | `mediatek,mt6589-smp` | Mainline |
-| CPU - frequency  |   N   |
-| CPU - CPUidle    |   N   |
-| Timer            |   Y   | `mediatek,mt6577-timer` | Mainline |
-| IRQ              |   Y   | ~~`mediatek,mt6589-sysirq`,~~ `mediatek,mt6577-sysirq` | Mainline |
-| GIC              |   Y   | `arm,cortex-a7-gic` | Mainline |
-| Watchdog         |   Y   | `mediatek,mt6589-wdt` | Mainline |
-| UART             |   Y   | `mediatek,mt6577-uart` | Mainline |
-| Storage          |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB              |   N   | `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
-| GPU              |   N   | | Worst PowerVR SGX5 |
-| Pinctrl          |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
-| GPIO             |   N   | |
-| I²C              |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
-| Audio            |   N   | |
-| Video            |   N   | | The video accelerator is independent of GPU |
-| Thermal          |   N   | |
-| Wi-Fi            |   N   | | MT6628 |
-| Bluetooth        |   N   | |
-| Modem            |   N   | | akku can't test it |
-| GPS              |   N   | |
-| Camera           |   N   | |
-| Suspend          |   N   | |
-| Clock            |   P   | `fixed-clock` | using fixed-clock. | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| Clock - topckgen |   N   | `mediatek,mt6589-topckgen`(dev/v6.16/mt6589-clock) | Downstream: `TORGPU` |
-| Clock - infracfg |   N   | `mediatek,mt6589-infracfg`(dev/v6.16/mt6589-clock) |
-| Clock - pericfg  |   N   | `mediatek,mt6589-pericfg`(dev/v6.16/mt6589-clock) |
-| SPI              |   N   | `mediatek,mt6589-spi`  | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
-| DMA              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
-| Battery          |   N   | |
-| Sensors          |   N   | | Accelerometer, Thermal etc... |
-| LED              |   N   | |
-| Real Time Clock  |   N   | |
-| Vibrator         |   N   | |
-| IOMMU (M4U)      |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
+| feature            | state | driver | info | dev |
+| ------------------ | ----- | ------ | ---- | --- |
+| SoC Base           |   Y   | `mediatek,mt6589` | Mainline |
+| CPU                |   P   | --- |
+| CPU - Core         |   Y   | `arm,cortex-a7` | Mainline |
+| CPU - SMP          |   Y   | `mediatek,mt6589-smp` | Mainline |
+| CPU - frequency    |   N   |
+| CPU - CPUidle      |   N   |
+| Timer              |   Y   | `mediatek,mt6577-timer` | Mainline |
+| IRQ                |   Y   | ~~`mediatek,mt6589-sysirq`,~~ `mediatek,mt6577-sysirq` | Mainline |
+| GIC                |   Y   | `arm,cortex-a7-gic` | Mainline |
+| Watchdog           |   Y   | `mediatek,mt6589-wdt` | Mainline |
+| UART               |   Y   | `mediatek,mt6577-uart` | Mainline |
+| Storage            |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| USB                |   N   | `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| GPU                |   N   | | Worst PowerVR SGX5 |
+| Pinctrl            |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
+| GPIO               |   N   | |
+| I²C                |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
+| Audio              |   N   | |
+| Video              |   N   | | The video accelerator is independent of GPU |
+| Thermal            |   N   | |
+| Wi-Fi              |   N   | | MT6628 |
+| Bluetooth          |   N   | |
+| Modem              |   N   | | akku can't test it |
+| GPS                |   N   | |
+| Camera             |   N   | |
+| Suspend            |   N   | |
+| Clock              |   P   | `fixed-clock` | using fixed-clock. | https://github.com/TeamYogaBlade2/linux/issues/2 |
+| Clock - topckgen   |   N   | `mediatek,mt6589-topckgen`(dev/v6.16/mt6589-clock) | Downstream: `TORGPU` |
+| Clock - infracfg   |   N   | `mediatek,mt6589-infracfg`(dev/v6.16/mt6589-clock) |
+| Clock - pericfg    |   N   | `mediatek,mt6589-pericfg`(dev/v6.16/mt6589-clock) |
+| Clock - apmixedsys |   N   | `mediatek,mt6589-apmixedsys`(dev/v6.16/mt6589-clock) |
+| SPI                |   N   | `mediatek,mt6589-spi`  | Mainline support for MT65xx is available? (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
+| DMA                |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
+| Battery            |   N   | |
+| Sensors            |   N   | | Accelerometer, Thermal etc... |
+| LED                |   N   | |
+| Real Time Clock    |   N   | |
+| Vibrator           |   N   | |
+| IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
