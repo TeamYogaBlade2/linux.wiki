@@ -39,7 +39,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GPS              |   N   | |
 | Camera           |   N   | |
 | Suspend          |   N   | |
-| Clock            |   P   | `fixed-clock` | using fixed-clock and mt2701 clock driver (base addr: 0xf0000000? check downstream mt_clkmgr.h). | https://github.com/TeamYogaBlade2/linux/issues/2 |
+| Clock            |   P   | `fixed-clock` | using fixed-clock. | https://github.com/TeamYogaBlade2/linux/issues/2 |
 | Clock - topckgen |   N   | `mediatek,mt6589-topckgen`(dev/v6.16/mt6589-clock) | Downstream: `TORGPU` |
 | Clock - infracfg |   N   | `mediatek,mt6589-infracfg`(dev/v6.16/mt6589-clock) |
 | Clock - pericfg  |   N   | `mediatek,mt6589-pericfg`(dev/v6.16/mt6589-clock) |
