@@ -13,6 +13,8 @@ cat arch/arm/boot/zImage arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.
 
 You may like `make -j10`.
 
+`echo boot | ./repack_MTK_img boot && fastboot flash boot boot.img && fastboot reboot`
+
 ## Device Tree
 
 The stock bootloader (lk) probably doesn't have Device Tree support.
