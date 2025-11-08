@@ -20,13 +20,14 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - frequency    |   N   |
 | CPU - CPUidle      |   N   |
 | Timer              |   Y   | `mediatek,mt6577-timer` | Mainline |
-| IRQ                |   Y   | ~~`mediatek,mt6589-sysirq`,~~ `mediatek,mt6577-sysirq` | Mainline |
+| IRQ                |   Y   | ~~`mediatek,mt6589-sysirq`~~, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   Y   | `arm,cortex-a7-gic` | Mainline |
 | Watchdog           |   Y   | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   Y   | `mediatek,mt6577-uart` | Mainline |
 | Storage            |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB                |   N   | `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
-| GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num, rev?) |
+| USB                |   N   | ~~`mediatek,mt2701-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| USB PHY            |   N   | ~~`mediatek,mt6589-tphy`~~, `mediatek,generic-tphy-v1`? |
+| GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
 | Pinctrl            |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | Pinctrl - EXT      |   N   | `mediatek,mt6589-pinctrl-ext` (wip) | |
 | GPIO               |   N   | |
