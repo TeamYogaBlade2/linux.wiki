@@ -55,6 +55,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
+| PMIC Wrap          |   N   | | `drivers/soc/mediatek/mtk-pmic-wrap.c` |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
