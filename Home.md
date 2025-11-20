@@ -57,6 +57,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | PMIC Wrap          |   N   | | `drivers/soc/mediatek/mtk-pmic-wrap.c` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
+| Vcodec - Encode    |   N   | |
+| Vcodec - Decode    |   N   | |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
