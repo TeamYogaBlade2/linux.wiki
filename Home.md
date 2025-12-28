@@ -61,10 +61,10 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
-| PMIC Wrap          |   N   | | `drivers/soc/mediatek/mtk-pmic-wrap.c` |
+| PMIC Wrap          |   N   | ~~`mediatek,mt6589-pwrap`~~ | `drivers/soc/mediatek/mtk-pmic-wrap.c` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
-| Vcodec - Decode    |   N   | |
+| Vcodec - Decode    |   N   |  |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
@@ -101,7 +101,7 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 | feature         | state | driver | info | dev |
 | --------------- | ----- | ------ | ---- | --- |
 | Display         |   P   | `simple-framebuffer` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
-| Touchscreen     |   N   | S7300, RMI4 protocol|
+| Touchscreen     |   N   | S7300, RMI4 protocol |
 
 #### b8000-h
 
