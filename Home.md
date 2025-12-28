@@ -64,7 +64,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | PMIC Wrap          |   N   | ~~`mediatek,mt6589-pwrap`~~ | `drivers/soc/mediatek/mtk-pmic-wrap.c` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
-| Vcodec - Decode    |   N   |  |
+| Vcodec - Decode    |   N   | |
+| eFuse              |   N   | `mediatek,efuse`? | `drivers/nvmem/mtk-efuse.c` |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
