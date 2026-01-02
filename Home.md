@@ -42,16 +42,17 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Camera             |   N   | |
 | Suspend            |   N   | |
 | Clock              |   P   | `fixed-clock` | using fixed-clock. | https://github.com/TeamYogaBlade2/linux/issues/2 |
-| Clock - topckgen   |   N   | `mediatek,mt6589-topckgen`(dev/v6.16/mt6589-clock) | Downstream: `TORGPU` |
-| Clock - infracfg   |   N   | `mediatek,mt6589-infracfg`(dev/v6.16/mt6589-clock) |
-| Clock - pericfg    |   N   | `mediatek,mt6589-pericfg`(dev/v6.16/mt6589-clock) |
-| Clock - apmixedsys |   N   | `mediatek,mt6589-apmixedsys`(dev/v6.16/mt6589-clock) |
-| Clock - audsys     |   N   | `mediatek,mt6589-audsys`(dev/v6.16/mt6589-clock) |
-| Clock - dispsys    |   N   | `mediatek,mt6589-dispsys`(dev/v6.16/mt6589-clock) |
-| Clock - imgsys     |   N   | `mediatek,mt6589-imgsys`(dev/v6.16/mt6589-clock) |
-| Clock - mfgsys     |   N   | `mediatek,mt6589-mfgsys`(dev/v6.16/mt6589-clock) |
-| Clock - vdecsys    |   N   | `mediatek,mt6589-vdecsys`(dev/v6.16/mt6589-clock) |
-| Clock - vencsys    |   N   | `mediatek,mt6589-vencsys`(dev/v6.16/mt6589-clock) |
+| Clock - topckgen   |   Y   | `mediatek,mt6589-topckgen` |
+| Clock - infracfg   |   Y   | `mediatek,mt6589-infracfg` |
+| Clock - pericfg    |   Y   | `mediatek,mt6589-pericfg` |
+| Clock - apmixedsys |   Y   | `mediatek,mt6589-apmixedsys` |
+| Clock - audsys     |   Y   | `mediatek,mt6589-audsys` |
+| Clock - dispsys    |   Y   | `mediatek,mt6589-dispsys` |
+| Clock - imgsys     |   Y   | `mediatek,mt6589-imgsys` |
+| Clock - mfgsys     |   Y   | `mediatek,mt6589-mfgsys` |
+| Clock - vdecsys    |   Y   | `mediatek,mt6589-vdecsys` |
+| Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
+| Power Domains      |   N   | `mediatek,mt6589-scpsys` |
 | SPI                |   N   | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | DMA                |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery            |   N   | |
