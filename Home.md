@@ -68,6 +68,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
 | eFuse              |   N   | `mediatek,efuse`? | `drivers/nvmem/mtk-efuse.c` |
+| PWM                |   N   | |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
