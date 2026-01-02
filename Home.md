@@ -18,7 +18,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - Core         |   Y   | `arm,cortex-a7` | Mainline |
 | CPU - SMP          |   Y   | `mediatek,mt6589-smp` & `mediatek,mt6589` | Mainline |
 | CPU - frequency    |   N   | ~~`mediatek,mt6589`~~ | `drivers/cpufreq/mediatek-cpufreq.c`, `drivers/cpufreq/cpufreq-dt-platdev.c` |
-| CPU - CPUidle      |   N   |
+| CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
 | Timer              |   Y   | `mediatek,mt6577-timer` | Mainline |
 | IRQ                |   Y   | ~~`mediatek,mt6589-sysirq`~~, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   Y   | `arm,cortex-a7-gic` | Mainline |
