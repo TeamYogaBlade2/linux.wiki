@@ -53,7 +53,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - mfgsys     |   Y   | `mediatek,mt6589-mfgsys` |
 | Clock - vdecsys    |   Y   | `mediatek,mt6589-vdecsys` |
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
-| Power Domains      |   N   | `mediatek,mt6589-scpsys` |
+| Power Domains      |   N   | `mediatek,mt6589-scpsys` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
 | SPI                |   N   | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | DMA                |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery            |   N   | |
