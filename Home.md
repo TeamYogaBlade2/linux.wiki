@@ -46,7 +46,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - topckgen   |   Y   | `mediatek,mt6589-topckgen` |
 | Clock - infracfg   |   Y   | `mediatek,mt6589-infracfg` |
 | Clock - pericfg    |   Y   | `mediatek,mt6589-pericfg` |
-| Clock - apmixedsys |   Y   | `mediatek,mt6589-apmixedsys` |
+| Clock - apmixedsys |   Y   | `mediatek,mt6589-apmixedsys` | TODO: support freqhopping |
 | Clock - audsys     |   Y   | `mediatek,mt6589-audsys` |
 | Clock - dispsys    |   Y   | `mediatek,mt6589-dispsys` |
 | Clock - imgsys     |   Y   | `mediatek,mt6589-imgsys` |
