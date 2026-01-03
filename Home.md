@@ -30,7 +30,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | USB PHY            |   N   | ~~`mediatek,mt6589-tphy`~~, `mediatek,generic-tphy-v1`? |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
 | Pinctrl            |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
-| Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | |
+| Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
 | GPIO               |   N   | |
 | I²C                |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
 | Audio              |   N   | |
@@ -63,7 +63,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
-| PMIC Wrap          |   N   | ~~`mediatek,mt6589-pwrap`~~ | `drivers/soc/mediatek/mtk-pmic-wrap.c` MT6320 |
+| PMIC Wrap          |   N   | ~~`mediatek,mt6589-pwrap`~~ | `drivers/soc/mediatek/mtk-pmic-wrap.c` MT6320 | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
