@@ -29,7 +29,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | USB                |   N   | ~~`mediatek,mt2701-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   N   | ~~`mediatek,mt6589-tphy`~~, `mediatek,generic-tphy-v1`? |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
-| Pinctrl            |   N   | `mediatek,mt6589-pinctrl` (wip) | Mainline support for MT65xx is available? (`Documentation/devicetree/bindings/pinctrl/mediatek,mt65xx-pinctrl.yaml`) | https://github.com/TeamYogaBlade2/linux/issues/4 |
+| Pinctrl            |   Y   | `mediatek,mt6589-pinctrl` | | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
 | GPIO               |   N   | |
 | I²C                |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
