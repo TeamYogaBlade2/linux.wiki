@@ -28,6 +28,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Storage            |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
 | USB                |   N   | ~~`mediatek,mt2701-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   N   | ~~`mediatek,mt6589-tphy`~~, `mediatek,generic-tphy-v1`? |
+| HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
 | Pinctrl            |   Y   | `mediatek,mt6589-pinctrl` | | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
@@ -55,7 +56,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
 | Power Domains      |   N   | `mediatek,mt6589-scpsys` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
 | SPI                |   N   | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
-| DMA                |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
+| (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery            |   N   | |
 | Sensors            |   N   | | Accelerometer, Thermal etc... |
 | LED                |   N   | |
