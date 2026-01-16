@@ -106,7 +106,7 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 | feature         | state | driver | info | dev |
 | --------------- | ----- | ------ | ---- | --- |
 | Display         |   P   | `simple-framebuffer` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
-| Touchscreen     |   N   | S7300, RMI4 protocol |
+| Touchscreen     |   N   | S7300 (Synaptics ClearPad 7300), RMI4 protocol |
 
 #### b8000-h
 
