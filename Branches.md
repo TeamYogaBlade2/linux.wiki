@@ -17,7 +17,3 @@ sent to upstream. [linux-mediatek](https://lists.infradead.org/pipermail/linux-m
 cherry-picked into `dev/v6.16/mt6589-pinctrl`. [8e1aeb](https://github.com/TeamYogaBlade2/linux/commit/8e1aeb161ef3a73c1461a452fca82a5d72acfe9f)
 
 sent to upstream. [linux-mediatek](https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102829.html)
-
-## `merged/v*/*`
-
-old branches
