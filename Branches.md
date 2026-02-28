@@ -10,10 +10,19 @@ developing branch.
 
 cherry-picked into `dev/v6.16/mt6589-pinctrl`. [af629ef](https://github.com/TeamYogaBlade2/linux/commit/af629efb66e13de102fa4c4bc0f637659a690ff5)
 
-sent to upstream. [linux-mediatek](https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102827.html)
+sent
+- https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102827.html
+- https://lore.kernel.org/linux-gpio/CAD++jLnG-GGxmGMmojYwSE4T3F1NjCDY-f0+CFC_Fi5gMA9v6A@mail.gmail.com/T/#t
 
 ### `dev/v6.19-rc4/pinctrl-mtk-v1-refactor`
 
 cherry-picked into `dev/v6.16/mt6589-pinctrl`. [8e1aeb](https://github.com/TeamYogaBlade2/linux/commit/8e1aeb161ef3a73c1461a452fca82a5d72acfe9f)
 
-sent to upstream. [linux-mediatek](https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102829.html)
+sent
+- https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102829.html
+
+### `dev/v7.0-rc1/mt6397-chip_id-fix`
+
+sent
+- https://lore.kernel.org/all/20260228190820.357538-1-akkun11.open@gmail.com/T/#u
+- https://lists.infradead.org/pipermail/linux-mediatek/2026-February/104168.html
