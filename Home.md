@@ -20,13 +20,13 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - frequency    |   N   | ~~`mediatek,mt6589`~~ | `drivers/cpufreq/mediatek-cpufreq.c`, `drivers/cpufreq/cpufreq-dt-platdev.c` |
 | CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
 | Timer              |   Y   | `mediatek,mt6577-timer` | Mainline |
-| IRQ                |   Y   | ~~`mediatek,mt6589-sysirq`~~, `mediatek,mt6577-sysirq` | Mainline |
+| IRQ                |   Y   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   Y   | `arm,cortex-a7-gic` | Mainline |
 | Watchdog           |   Y   | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   Y   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
 | Storage            |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB                |   N   | ~~`mediatek,mt2701-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| USB                |   N   | `mediatek,mt2701-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   N   | ~~`mediatek,mt6589-tphy`~~, `mediatek,generic-tphy-v1`? |
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
@@ -60,12 +60,14 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Battery            |   N   | |
 | Sensors            |   N   | | Accelerometer, Thermal etc... |
 | LED                |   N   | |
-| Real Time Clock    |   N   | |
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
-| PMIC Wrap          |   N   | ~~`mediatek,mt6589-pwrap`~~ | `drivers/soc/mediatek/mtk-pmic-wrap.c` MT6320 | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
+| PMIC Wrap          |Y (dev)| `mediatek,mt6589-pwrap` | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
+| PMIC               |P (dev)| `mediatek,mt6320` |
+| PMIC Keys          |N (dev)| `mediatek,mt6320-keys` |
+| Real Time Clock    |Y (dev)| `mediatek,mt6320-rtc` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
