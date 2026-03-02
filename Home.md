@@ -4,8 +4,10 @@
 | --- | ----- |
 |  U  | Upstream |
 |  Y  | Works |
-|  N  | Not Working |
+| Y (dev) | Working on development branch |
 |  P  | Partial |
+| P (dev) | Partial working on development branch |
+|  N  | Not Working |
 | N/A | Unknown, not checked. You can check it and report via issue(s) |
 
 ### SoC
