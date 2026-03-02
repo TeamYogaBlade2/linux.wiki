@@ -2,6 +2,7 @@
 
 | str | state |
 | --- | ----- |
+|  U  | Upstream |
 |  Y  | Works |
 |  N  | Not Working |
 |  P  | Partial |
@@ -13,17 +14,17 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
-| SoC Base           |   Y   | `mediatek,mt6589` | Mainline |
+| SoC Base           |   U   | `mediatek,mt6589` | Mainline |
 | CPU                |   P   | --- |
-| CPU - Core         |   Y   | `arm,cortex-a7` | Mainline |
-| CPU - SMP          |   Y   | `mediatek,mt6589-smp` & `mediatek,mt6589` | Mainline |
+| CPU - Core         |   U   | `arm,cortex-a7` | Mainline |
+| CPU - SMP          |   U   | `mediatek,mt6589-smp` & `mediatek,mt6589` | Mainline |
 | CPU - frequency    |   N   | ~~`mediatek,mt6589`~~ | `drivers/cpufreq/mediatek-cpufreq.c`, `drivers/cpufreq/cpufreq-dt-platdev.c` |
 | CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
-| Timer              |   Y   | `mediatek,mt6577-timer` | Mainline |
-| IRQ                |   Y   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
-| GIC                |   Y   | `arm,cortex-a7-gic` | Mainline |
-| Watchdog           |   Y   | `mediatek,mt6589-wdt` | Mainline |
-| UART               |   Y   | `mediatek,mt6577-uart` | Mainline |
+| Timer              |   U   | `mediatek,mt6577-timer` | Mainline |
+| IRQ                |   U   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
+| GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
+| Watchdog           |   U   | `mediatek,mt6589-wdt` | Mainline |
+| UART               |   U   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
 | Storage            |   N   | `mediatek,mt2701-mmc`? | The same driver will probably be used for the eMMC and SD card. `drivers/mmc/host/mtk-sd.c` probably works with `mediatek,mt2701-mmc` | https://github.com/TeamYogaBlade2/linux/issues/6 |
 | USB                |   N   | `mediatek,mt2701-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
