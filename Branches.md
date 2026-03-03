@@ -17,6 +17,7 @@ cherry-picked into `dev/v6.16/mt6589-pinctrl`. [af629ef](https://github.com/Team
 sent (merged)
 - https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102827.html
 - https://lore.kernel.org/linux-gpio/CAD++jLnG-GGxmGMmojYwSE4T3F1NjCDY-f0+CFC_Fi5gMA9v6A@mail.gmail.com/T/#t
+- https://github.com/torvalds/linux/commit/ca3299dc3d6d9791c7e4a9bb7474150e66a525fe
 
 ### `patch/pinctrl-mtk-v1-multibase`
 
