@@ -35,3 +35,6 @@ sent
 ### `patch/clk-mtk-cpumux`
 
 https://github.com/TeamYogaBlade2/linux/issues/22
+
+sent
+- https://lore.kernel.org/lkml/20260304181024.738391-1-akkun11.open@gmail.com/T/#mba3144ec805ff95cff2a910c1607681fe9f742a9
