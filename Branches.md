@@ -38,3 +38,8 @@ https://github.com/TeamYogaBlade2/linux/issues/22
 
 sent
 - https://lore.kernel.org/lkml/20260304181024.738391-1-akkun11.open@gmail.com/T/#mba3144ec805ff95cff2a910c1607681fe9f742a9
+
+### `patch/blade-dts-init`
+
+sent
+- https://lore.kernel.org/lkml/20260304192417.818211-1-akkun11.open@gmail.com/T/#m44f7a4c7219750aa4e7387b33b8a5e91e8418284
