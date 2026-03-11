@@ -28,9 +28,10 @@ sent (withdrawn)
 
 ### `patch/mt6397-chip_id-fix`
 
-sent
+sent (merged)
 - https://lore.kernel.org/all/20260228190820.357538-1-akkun11.open@gmail.com/T/#u
 - https://lists.infradead.org/pipermail/linux-mediatek/2026-February/104168.html
+- https://github.com/external-mirrors/linux-next/commit/25d50197a6287fae5ba39b8b782da4a38843f67e
 
 ### `patch/clk-mtk-cpumux`
 
