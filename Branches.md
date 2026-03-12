@@ -49,3 +49,10 @@ sent
 
 sent
 - https://lore.kernel.org/linux-arm-kernel/20260305185116.781184-1-akkun11.open@gmail.com/T/#t
+
+### `patch/mediatek-gpio-ranges-fix`
+
+https://github.com/TeamYogaBlade2/linux/issues/32
+
+sent
+- https://lore.kernel.org/linux-mediatek/20260312041533.187553-1-akkun11.open@gmail.com/T/#t
