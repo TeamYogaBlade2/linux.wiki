@@ -121,8 +121,8 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 | Accelerometer         |   N   | `bosch,bma255` | BMA255, i2c-3/3-0011 |
 | Magnetometer          |   N   | `bosch,bmm150` | bmm050, i2c-3/3-0013 | https://github.com/torvalds/linux/commit/13961ef828cbc254cc272221b7fc54851caa39a7 |
 | Ambient Light Sensor  |   N   | | AL3320B, i2c-3/3-001c |
-| Fuel Gauge            |   N   | `ti,bq27541` | mainline, i2c-4 `bq24190.yaml` |
-| Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq27xxx.yaml` |
+| Fuel Gauge            |   N   | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
+| Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 
 #### b8000-h
 
