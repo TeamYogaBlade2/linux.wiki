@@ -35,6 +35,7 @@ cherry-picked into `dev/v6.16/mt6589-pinctrl`. [8e1aeb](https://github.com/TeamY
 https://github.com/TeamYogaBlade2/linux/issues/22
 
 - https://lore.kernel.org/lkml/20260304181024.738391-1-akkun11.open@gmail.com/T/#mba3144ec805ff95cff2a910c1607681fe9f742a9
+- https://patchwork.kernel.org/project/linux-clk/list/?series=1061489
 
 ### `patch/blade-dts-init`
 
