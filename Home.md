@@ -38,7 +38,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
 | GPIO               |   N   | |
 | I²C                |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
-| Audio              |   N   | |
+| Audio              |   N   | | | https://github.com/bq/aquaris-5/tree/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/sound/soc/mediatek |
 | Video              |   N   | | The video accelerator is independent of GPU |
 | Thermal            |   N   | |
 | Wi-Fi              |   N   | | MT6628 |
