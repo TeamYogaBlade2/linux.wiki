@@ -22,6 +22,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - SMP          |   U   | `mediatek,mt6589-smp` & `mediatek,mt6589` | Mainline |
 | CPU - frequency    |   N   | ~~`mediatek,mt6589`~~ | `drivers/cpufreq/mediatek-cpufreq.c`, `drivers/cpufreq/cpufreq-dt-platdev.c` |
 | CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
+| CPU - Hotplug      |   N   | `mediatek,mt6589-smp` | https://github.com/mt6572-mainline/linux/commit/6c7ac0ffb4e75a246d29067e9b5c0b99a556efa1 |
 | Timer              |   U   | `mediatek,mt6577-timer` | Mainline |
 | IRQ                |   U   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
