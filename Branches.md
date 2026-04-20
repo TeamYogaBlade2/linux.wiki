@@ -10,7 +10,7 @@ developing branch.
 
 for upstream
 
-### `patch/pinctrl-mtk-v1-drv_offset` (merged)
+### `patch/pinctrl-mtk-v1-drv_offset` (merged v7.0)
 
 cherry-picked into `dev/v6.16/mt6589-pinctrl`. [af629ef](https://github.com/TeamYogaBlade2/linux/commit/af629efb66e13de102fa4c4bc0f637659a690ff5)
 
