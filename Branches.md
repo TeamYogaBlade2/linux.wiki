@@ -29,6 +29,7 @@ cherry-picked into `dev/v6.16/mt6589-pinctrl`. [8e1aeb](https://github.com/TeamY
 - https://lore.kernel.org/all/20260228190820.357538-1-akkun11.open@gmail.com/T/#u
 - https://lists.infradead.org/pipermail/linux-mediatek/2026-February/104168.html
 - https://github.com/external-mirrors/linux-next/commit/25d50197a6287fae5ba39b8b782da4a38843f67e
+- https://github.com/torvalds/linux/commit/a09506820afa391e0a8ecc4b05c954f21e50b1de
 
 ### `patch/clk-mtk-cpumux`
 
@@ -57,6 +58,10 @@ https://github.com/TeamYogaBlade2/linux/issues/32
 - https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=820ed0c1a13c5fafb36232538d793f99a0986ef3
 - https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=b62a927f4a46a7f58d88ba3d5fb6e88e1a4b4603
 - https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=c4c4823c8a5baa10b8100b01f49d7c3f4a871689
+- https://github.com/torvalds/linux/commit/c4c4823c8a5baa10b8100b01f49d7c3f4a871689
+- https://github.com/torvalds/linux/commit/b62a927f4a46a7f58d88ba3d5fb6e88e1a4b4603
+- https://github.com/torvalds/linux/commit/820ed0c1a13c5fafb36232538d793f99a0986ef3
+
 
 ### `patch/mt6589-armv7-timer`
 
