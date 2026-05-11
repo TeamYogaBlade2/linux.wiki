@@ -63,6 +63,7 @@ https://github.com/TeamYogaBlade2/linux/issues/32
 - https://github.com/torvalds/linux/commit/820ed0c1a13c5fafb36232538d793f99a0986ef3
 
 
-### `patch/mt6589-armv7-timer`
+### `patch/mt6589-armv7-timer` (merged)
 
 - https://lore.kernel.org/linux-arm-kernel/20260325144500.667385-1-akkun11.open@gmail.com/T/
+- https://lore.kernel.org/linux-arm-kernel/177849286725.117937.1598232312363149560.b4-ty@collabora.com/
