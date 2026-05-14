@@ -5,13 +5,13 @@ git clone https://github.com/TeamYogaBlade2/linux
 #  clone --depth=1
 cd linux
 export ARCH=arm
-export CROSS_COMPILE=arm-none-eabi-
+export LLVM=1
 make lenovo-blade_defconfig
 make
 cat arch/arm/boot/zImage arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dtb > path_to_kernel
 ```
 
-You may like `make -j10`.
+You may like `make -j10` or `export CROSS_COMPILE=arm-none-eabi-`
 
 `cat ../linux/arch/arm/boot/zImage ../linux/arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dtb > boot/boot.img-kernel && echo boot | ./repack_MTK_img boot && fastboot flash boot boot.img && fastboot reboot`
 
