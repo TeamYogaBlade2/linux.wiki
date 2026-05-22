@@ -12,11 +12,7 @@ for upstream
 
 ### `patch/pinctrl-mtk-v1-drv_offset` (merged v7.0)
 
-cherry-picked into `dev/v6.16/mt6589-pinctrl`. [af629ef](https://github.com/TeamYogaBlade2/linux/commit/af629efb66e13de102fa4c4bc0f637659a690ff5)
-
-- https://lists.infradead.org/pipermail/linux-mediatek/2026-January/102827.html
-- https://lore.kernel.org/linux-gpio/CAD++jLnG-GGxmGMmojYwSE4T3F1NjCDY-f0+CFC_Fi5gMA9v6A@mail.gmail.com/T/#t
-- https://github.com/torvalds/linux/commit/ca3299dc3d6d9791c7e4a9bb7474150e66a525fe
+https://github.com/TeamYogaBlade2/linux/pull/43
 
 ### `patch/pinctrl-mtk-v1-multibase` (withdrawn)
 
@@ -26,10 +22,7 @@ cherry-picked into `dev/v6.16/mt6589-pinctrl`. [8e1aeb](https://github.com/TeamY
 
 ### `patch/mt6397-chip_id-fix` (merged)
 
-- https://lore.kernel.org/all/20260228190820.357538-1-akkun11.open@gmail.com/T/#u
-- https://lists.infradead.org/pipermail/linux-mediatek/2026-February/104168.html
-- https://github.com/external-mirrors/linux-next/commit/25d50197a6287fae5ba39b8b782da4a38843f67e
-- https://github.com/torvalds/linux/commit/a09506820afa391e0a8ecc4b05c954f21e50b1de
+https://github.com/TeamYogaBlade2/linux/pull/42
 
 ### `patch/clk-mtk-cpumux`
 
@@ -52,18 +45,8 @@ https://github.com/TeamYogaBlade2/linux/issues/22
 
 ### `patch/mediatek-gpio-ranges-fix` (merged)
 
-https://github.com/TeamYogaBlade2/linux/issues/32
-
-- https://lore.kernel.org/linux-mediatek/20260312041533.187553-1-akkun11.open@gmail.com/T/#
-- https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=820ed0c1a13c5fafb36232538d793f99a0986ef3
-- https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=b62a927f4a46a7f58d88ba3d5fb6e88e1a4b4603
-- https://git.kernel.org/pub/scm/linux/kernel/git/mediatek/linux.git/commit/?h=v7.0-next/dts64&id=c4c4823c8a5baa10b8100b01f49d7c3f4a871689
-- https://github.com/torvalds/linux/commit/c4c4823c8a5baa10b8100b01f49d7c3f4a871689
-- https://github.com/torvalds/linux/commit/b62a927f4a46a7f58d88ba3d5fb6e88e1a4b4603
-- https://github.com/torvalds/linux/commit/820ed0c1a13c5fafb36232538d793f99a0986ef3
-
+https://github.com/TeamYogaBlade2/linux/pull/41
 
 ### `patch/mt6589-armv7-timer` (merged)
 
-- https://lore.kernel.org/linux-arm-kernel/20260325144500.667385-1-akkun11.open@gmail.com/T/
-- https://lore.kernel.org/linux-arm-kernel/177849286725.117937.1598232312363149560.b4-ty@collabora.com/
+https://github.com/TeamYogaBlade2/linux/pull/40
