@@ -69,9 +69,6 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
 | PMIC Wrap          |   Y   | `mediatek,mt6589-pwrap` |
-| PMIC               |   P   | `mediatek,mt6320` |
-| PMIC Keys          |   N   | `mediatek,mt6320-keys` |
-| Real Time Clock    |   Y   | `mediatek,mt6320-rtc` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
@@ -97,6 +94,14 @@ Previous research:
 
 - https://gitlab.com/vinibali/linux/-/issues/1
 - https://github.com/arzam16/empty-sixty-five
+
+### PMIC
+
+| feature            | state | driver | info | dev |
+| ------------------ | ----- | ------ | ---- | --- |
+| PMIC               |   P   | `mediatek,mt6320` |
+| PMIC Keys          |   N   | `mediatek,mt6320-keys` |
+| Real Time Clock    |   Y   | `mediatek,mt6320-rtc` |
 
 ### Board
 
