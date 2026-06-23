@@ -23,6 +23,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - frequency    |   N   | ~~`mediatek,mt6589`~~ | `drivers/cpufreq/mediatek-cpufreq.c`, `drivers/cpufreq/cpufreq-dt-platdev.c` |
 | CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
 | CPU - Hotplug      |   N   | `mediatek,mt6589-smp` | https://github.com/mt6572-mainline/linux/commit/6c7ac0ffb4e75a246d29067e9b5c0b99a556efa1 |
+| Generic Timer      |   U   | `arm,armv7-timer` | Mainline (Linux 7.2 https://github.com/torvalds/linux/commit/2a5d54507c68c2a8de9d6f6746f23771d38f4dbc)|
 | Timer              |   U   | `mediatek,mt6577-timer` | Mainline |
 | IRQ                |   U   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
