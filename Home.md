@@ -35,9 +35,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
 | Pinctrl            |   Y   | `mediatek,mt6589-pinctrl` | | https://github.com/TeamYogaBlade2/linux/issues/4 |
-| Pinctrl - EXT      |   N   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
-| GPIO               |   N   | |
-| I²C                |   N   | `mediatek,mt6589-i2c` | Mainline support for MT65xx is available (`drivers/i2c/busses/i2c-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/11 |
+| Pinctrl - EXT      |   Y   | `mediatek,mt6320-pinctrl` (wip) | | https://github.com/TeamYogaBlade2/linux/tree/dev/v6.16/mt6320 |
+| I²C                |   N   | `mediatek,mt6589-i2c` | | https://github.com/TeamYogaBlade2/linux/issues/11 |
 | Audio              |   N   | | | https://github.com/bq/aquaris-5/tree/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/sound/soc/mediatek |
 | Video              |   N   | | The video accelerator is independent of GPU |
 | Thermal            |   N   | |
@@ -58,14 +57,14 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - mfgsys     |   Y   | `mediatek,mt6589-mfgsys` |
 | Clock - vdecsys    |   Y   | `mediatek,mt6589-vdecsys` |
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
-| Power Domains      |   N   | `mediatek,mt6589-scpsys` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
+| Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
 | SPI                |   N   | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery            |   N   | |
 | Sensors            |   N   | | Accelerometer, Thermal etc... |
 | LED                |   N   | |
 | Vibrator           |   N   | |
-| IOMMU (M4U)        |   N   | `mediatek,mt2701-m4u`? | `drivers/iommu/mtk_iommu_v1.c` |
+| IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
 | PMIC Wrap          |   Y   | `mediatek,mt6589-pwrap` |
@@ -95,7 +94,7 @@ Previous research:
 - https://gitlab.com/vinibali/linux/-/issues/1
 - https://github.com/arzam16/empty-sixty-five
 
-### PMIC
+### MT6320 PMIC
 
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
