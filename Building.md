@@ -9,6 +9,7 @@ export LLVM=1
 make lenovo-blade_defconfig
 make
 cat arch/arm/boot/zImage arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dtb > path_to_kernel
+./scripts/clang-tools/gen_compile_commands.py
 ```
 
 You may like `make -j10` or `export CROSS_COMPILE=arm-none-eabi-`
