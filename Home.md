@@ -36,7 +36,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
 | Pinctrl            |   Y   | `mediatek,mt6589-pinctrl` | | https://github.com/TeamYogaBlade2/linux/issues/4 |
-| I²C                |   N   | `mediatek,mt6589-i2c` | | https://github.com/TeamYogaBlade2/linux/issues/11 |
+| I²C                | Y (U) | `mediatek,mt6589-i2c` | | https://github.com/TeamYogaBlade2/linux/issues/11 |
 | Audio              |   N   | | | https://github.com/bq/aquaris-5/tree/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/sound/soc/mediatek |
 | Video              |   N   | | The video accelerator is independent of GPU |
 | Thermal            |   N   | |
