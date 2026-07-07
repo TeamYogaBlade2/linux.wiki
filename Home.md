@@ -31,7 +31,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
 | Storage (MSDC)     |   P   | `mediatek,mt2701-mmc`, `mediatek,mt2701-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB                |   P   | `mediatek,mt2701-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| USB 2.0            |   Y   | ~~`mediatek,mt6589-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   P   | `mediatek,mt6589-tphy` |
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX5 (Core num: 1, rev: 115) |
