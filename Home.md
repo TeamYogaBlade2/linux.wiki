@@ -84,10 +84,7 @@ https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob
 
 irqs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/include/mach/mt_irq.h
 
-mt6582 clock: https://github.com/cristianc/u-boot-mt65xx/blob/mt6582-1st/drivers/clk/mediatek/clk-mt6582.c
-
 Previous research:
-
 - https://gitlab.com/vinibali/linux/-/issues/1
 - https://github.com/arzam16/empty-sixty-five
 
