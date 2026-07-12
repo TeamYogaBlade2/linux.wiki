@@ -82,9 +82,6 @@ all features: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jell
 
 https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/core.c
 
-IO memory starts from `0x10000000`.
-https://github.com/TeamYogaBlade2/linux/issues/2#issuecomment-3264247659
-
 irqs: https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/blob/main/mediatek/platform/mt6589/kernel/core/include/mach/mt_irq.h
 
 mt6582 clock: https://github.com/cristianc/u-boot-mt65xx/blob/mt6582-1st/drivers/clk/mediatek/clk-mt6582.c
@@ -100,7 +97,7 @@ Previous research:
 | ------------------ | ----- | ------ | ---- | --- |
 | PMIC               |   P   | `mediatek,mt6320` |
 | Power Controller   |   ?   | `mediatek,mt6323-pwrc` |
-| PMIC Keys          |   N   | `mediatek,mt6320-keys` |
+| PMIC Keys          |   ?   | `mediatek,mt6320-keys` |
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
@@ -113,9 +110,7 @@ Please wait for the U-Boot port to be completed.
 
 #### b8000-f
 
-Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
-
-`P`
+Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 
 | feature               | state | driver | info | dev |
 | --------------------- | ----- | ------ | ---- | --- |
@@ -131,11 +126,20 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-blade-b8000-f.dts`
 | Ambient Light Sensor  |   N   | | AL3320B, i2c-3/3-001c |
 | Fuel Gauge            |   N   | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
 | Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
+| USB OTG               |   N   |
 
 #### b8000-h
 
 `N/A`
 
-#### b6000-f, b6000-h
+#### b6000-f
+
+`N/A`
+
+#### b6000-h
+
+`N/A`
+
+#### b6000-hv
 
 `N/A`
