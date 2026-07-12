@@ -105,7 +105,24 @@ The kernel that incorporates all the necessary drivers will be larger than the b
 Also, LittleKernel probably doesn't support Device Tree.
 Please wait for the U-Boot port to be completed.
 
-#### b8000-f
+https://pcsupport.lenovo.com/us/en/products/tablets/yoga-series/yoga-tablet-10-b8000/z0al/document-userguide/doc_userguide
+- https://download.lenovo.com/consumer/mobiles_pub/lenovo_yoga_tablet_8-10_ipig_v0.1_en_20130916.pdf
+- https://download.lenovo.com/consumer/mobiles_pub/lenovo_yoga_tablet_8-10_qsg_en_v0.1_20130916.pdf
+- https://download.lenovo.com/consumer/mobiles_pub/yoga_tablet_8-10_hmm_en_20130916.pdf
+
+#### b6000-f (Lenovo B6000-F: 60043; Z0AF)
+
+`N/A`
+
+#### b6000-h (Lenovo B6000-H: 60044; Z0AG)
+
+`N/A`
+
+#### b6000-hv (Lenovo B6000-HV: 60045; Z0AH)
+
+`N/A`
+
+#### b8000-f (Lenovo B8000-F: 60046; Z0AL)
 
 Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 
@@ -125,18 +142,6 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 | Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 | USB OTG               |   N   |
 
-#### b8000-h
-
-`N/A`
-
-#### b6000-f
-
-`N/A`
-
-#### b6000-h
-
-`N/A`
-
-#### b6000-hv
+#### b8000-h (Lenovo B8000-H: 60047; Z0AJ)
 
 `N/A`
