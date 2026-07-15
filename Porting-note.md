@@ -39,7 +39,7 @@ void upmu_set_rg_vbat_cv_vth(U32 val)
 ```
 https://github.com/bq/aquaris-5/blob/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/mediatek/platform/mt6589/kernel/drivers/power/upmu_common.c#L251-L277
 
-(akku's PMIC is CID: 2020)
+(akku's PMIC CID: 2020)
 
 ### vrf18_2 mode name
 
