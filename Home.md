@@ -93,12 +93,15 @@ Previous research:
 
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
-| PMIC               |   P   | `mediatek,mt6320` |
-| Power Controller   |   ?   | `mediatek,mt6323-pwrc` |
-| PMIC Keys          |   ?   | `mediatek,mt6320-keys` |
+| Core               |   Y   | `mediatek,mt6320` |
+| Power Controller   | ? (Y) | `mediatek,mt6323-pwrc` |
+| PMIC Keys          | ? (Y) | `mediatek,mt6320-keys` |
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
+| AUXADC             |   N   |
+| eFuse              |   N   |
+| Thermal            |   N   |
 
 ### MT6628 
 
