@@ -99,6 +99,24 @@ Previous research:
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
 
+### MT6628 
+
+| feature               | state | driver | info | dev |
+| --------------------- | ----- | ------ | ---- | --- |
+| SDIO                  |   N   |
+| UART                  |   N   |
+| Pinctrl               |   N   |
+| Firmware              |   N   |
+| (Wireless features)   |   N   |
+| Wi-Fi                 |   N   |
+| FM Radio              |   N   |
+| Bluetooth             |   N   |
+| GPS                   |   N   |
+| (MISC)                |   N   |
+| Power Save Mode       |   N   |
+| Clock                 |   N   |
+| HIF Low Power Control |   N   |
+
 ### Board
 
 The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
