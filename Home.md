@@ -124,7 +124,7 @@ Previous research:
 ### Board
 
 The kernel that incorporates all the necessary drivers will be larger than the boot/recovery partition (6MiB) and is currently unbootable.
-Also, LittleKernel probably doesn't support Device Tree.
+Also, LittleKernel doesn't support Device Tree.
 Please wait for the U-Boot port to be completed.
 
 https://pcsupport.lenovo.com/us/en/products/tablets/yoga-series/yoga-tablet-10-b8000/z0al/document-userguide/doc_userguide
