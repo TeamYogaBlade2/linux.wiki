@@ -62,7 +62,6 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
 | SPI                |  N/A  | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
-| Battery            |   N   | |
 | Sensors            |   N   | | Accelerometer, Thermal etc... |
 | LED                |   N   | |
 | Vibrator           |   N   | |
@@ -164,6 +163,7 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 | Fuel Gauge            |   N   | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
 | Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 | USB OTG               |   N   |
+| Battery               |   N   | `simple-battery` |
 
 #### b8000-h (Lenovo B8000-H: 60047; Z0AJ)
 
