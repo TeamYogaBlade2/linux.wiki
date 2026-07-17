@@ -3,6 +3,7 @@
 | str | state |
 | --- | ----- |
 |  U  | Upstream |
+|  S  | Patch sent |
 |  Y  | Works |
 | Y (dev) | Working on development branch |
 |  P  | Partial |
@@ -28,7 +29,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Timer              |   U   | `mediatek,mt6577-timer` | Mainline |
 | IRQ                |   U   | `mediatek,mt6589-sysirq`, `mediatek,mt6577-sysirq` | Mainline |
 | GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
-| Watchdog           |   U   | `mediatek,mt6589-wdt` | Mainline |
+| Watchdog           | S (U) | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
 | Storage (MSDC)     |   P   | ~~`mediatek,mt6589-mmc`~~, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
@@ -59,7 +60,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - vdecsys    |   Y   | `mediatek,mt6589-vdecsys` |
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
 | Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
-| SPI                |   N   | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
+| SPI                |  N/A  | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | Battery            |   N   | |
 | Sensors            |   N   | | Accelerometer, Thermal etc... |
@@ -68,7 +69,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
 | Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
-| PMIC Wrap          |   Y   | `mediatek,mt6589-pwrap` |
+| PMIC Wrap          |   S   | `mediatek,mt6589-pwrap` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
