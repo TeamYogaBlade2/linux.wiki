@@ -32,8 +32,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Watchdog           | S (U) | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
-| Storage (MSDC)     |   P   | ~~`mediatek,mt6589-mmc`~~, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB 2.0            |   Y   | ~~`mediatek,mt6589-musb`~~, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| Storage (MSDC)     |   P   | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| USB 2.0            |   Y   | `mediatek,mt6589-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   P   | `mediatek,mt6589-tphy` |
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX544 (Core num: 1, rev: 115) |
@@ -93,10 +93,10 @@ Previous research:
 
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
-| Core               |   Y   | `mediatek,mt6320` |
-| Power Controller   | ? (Y) | `mediatek,mt6323-pwrc` |
+| MFD                |   Y   | `mediatek,mt6320` |
+| Power Controller   | ? (Y) | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` |
 | PMIC Keys          | ? (Y) | `mediatek,mt6320-keys` |
-| Real Time Clock    |   Y   | `mediatek,mt6320-rtc` |
+| Real Time Clock    |   Y   | `mediatek,mt6320-rtc`, `mediatek,mt6397-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
 | AUXADC             |   N   |
