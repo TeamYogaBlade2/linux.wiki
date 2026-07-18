@@ -102,6 +102,7 @@ Previous research:
 | AUXADC             |   N   |
 | eFuse              |   N   |
 | Thermal            |   N   |
+| Clock              | ? (Y) | `mediatek,mt6320-clk` | untested |
 
 ### MT6628 
 
