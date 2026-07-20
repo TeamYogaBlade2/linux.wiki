@@ -72,9 +72,9 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
-| eFuse              |   N   | `mediatek,efuse`? | `drivers/nvmem/mtk-efuse.c` |
+| eFuse              | ? (Y) | `mediatek,mt6589-efuse`, `mediatek,mt6572-efuse` | `drivers/nvmem/mtk-efuse.c` |
 | PWM                |   N   | |
-| Keypad             |   N   | |
+| Keypad             | ? (U) | `mediatek,mt6589-keypad`, `mediatek,mt6779-keypad` |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
