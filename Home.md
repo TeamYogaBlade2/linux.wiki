@@ -31,9 +31,9 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
 | Watchdog           | S (U) | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
-| UART DMA           |   Y   | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
-| Storage (MSDC)     |   P   | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
-| USB 2.0            |   Y   | `mediatek,mt6589-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
+| UART DMA           | Y (U) | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
+| Storage (MSDC)     | Y (U) | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| USB 2.0            | Y (U) | `mediatek,mt6589-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   P   | `mediatek,mt6589-tphy` |
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX544 (Core num: 1, rev: 115) |
@@ -153,19 +153,19 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 | feature               | state | driver | info | dev |
 | --------------------- | ----- | ------ | ---- | --- |
 | Display               |   P   | `simple-framebuffer` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
-| Touchscreen           |   N   | `syna,rmi4-i2c` | S7300 (Synaptics ClearPad 7300), RMI4 protocol, i2c-0/0-0038 |
+| Touchscreen           | N (U) | `syna,rmi4-i2c` | S7300 (Synaptics ClearPad 7300), RMI4 protocol, i2c-0/0-0038 |
 | Camera - Lens         |   N   | | FM50AF, i2c-1/1-0018 |
 | Camera - Calibration  |   N   | | CAM_CAL_DRV, i2c-1/1-0036 |
 | Camera - EEPROM       |   N   | | dummy_eeprom, i2c-1/1-0050 (maybe not needed) |
 | Camera - Hardware     |   N   | | kd_camera_hw, i2c-1/1-007f |
 | Camera - Hardware 2   |   N   | | kd_camera_hw_bus2, i2c-2/2-007f |
-| Accelerometer         |   Y   | `bosch,bma255` | BMA255, i2c-3/3-0011, untested, EINT 2,6,7? |
-| Magnetometer          |   Y   | `bosch,bmm150` | bmm050, i2c-3/3-0013, untested | https://github.com/torvalds/linux/commit/13961ef828cbc254cc272221b7fc54851caa39a7 |
+| Accelerometer         | Y (U) | `bosch,bma255` | BMA255, i2c-3/3-0011, untested, EINT 2,6,7? |
+| Magnetometer          | Y (U) | `bosch,bmm150` | bmm050, i2c-3/3-0013, untested | https://github.com/torvalds/linux/commit/13961ef828cbc254cc272221b7fc54851caa39a7 |
 | Ambient Light Sensor  |   N   | | AL3320B, i2c-3/3-001c |
-| Fuel Gauge            |   N   | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
-| Battery Charger       |   N   | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
+| Fuel Gauge            | N (U) | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
+| Battery Charger       | N (U) | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 | USB OTG               |   N   |
-| Battery               |   N   | `simple-battery` |
+| Battery               | N (U) | `simple-battery` |
 
 #### b8000-h (Lenovo B8000-H: 60047; Z0AJ)
 
