@@ -95,7 +95,7 @@ Previous research:
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
 | MFD                |   Y   | `mediatek,mt6320` |
-| Power Controller   | ? (Y) | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` |
+| Power Controller   |   Y   | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` |
 | PMIC Keys          | ? (Y) | `mediatek,mt6320-keys` |
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc`, `mediatek,mt6397-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
