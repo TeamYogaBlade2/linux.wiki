@@ -22,7 +22,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | CPU - Core         |   U   | `arm,cortex-a7` | Mainline |
 | CPU - SMP          | Y (U) | `mediatek,mt6589-smp` & `mediatek,mt6589` | Mainline, https://github.com/TeamYogaBlade2/linux/pull/70 |
 | CPU - frequency    |   Y   | `mediatek,mt6589` | `drivers/cpufreq/mediatek-cpufreq.c` |
-| CPU - CPUidle      |   N   | `arm,idle-state` | Mainline, needs DT |
+| CPU - CPUidle      |   N   | `arm,idle-state` |
 | CPU - Hotplug      |   N   | `mediatek,mt6589-smp` | https://github.com/mt6572-mainline/linux/commit/d71a947e148a2dff739d140c9d5fdfebb7c91011 https://github.com/mt6572-mainline/linux/commit/dd820a32c4e94490438d3f4f8a5270703ec17847 https://matrix.to/#/!HYhQKvbCtjMyVNDifY:nope.chat/$TTc8Qz9ajf9vZSQvOfXR2Odtty8as8H9hsrcW8VqPKU?via=unredacted.org&via=matrix.org&via=nope.chat |
 | CPU - Cache        |   Y   |
 | Generic Timer      |   U   | `arm,armv7-timer` | Mainline (Linux 7.2 https://github.com/torvalds/linux/commit/2a5d54507c68c2a8de9d6f6746f23771d38f4dbc)|
