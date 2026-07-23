@@ -42,10 +42,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Audio              |   N   | | | https://github.com/bq/aquaris-5/tree/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/sound/soc/mediatek |
 | Video              |   N   | | The video accelerator is independent of GPU |
 | Thermal            |   N   | |
-| Wi-Fi              |   N   | | MT6628 |
-| Bluetooth          |   N   | |
 | Modem              |   N   | | akku can't test it |
-| GPS                |   N   | |
 | Camera             |   N   | |
 | Suspend            |   N   | |
 | Clock              |   P   | `fixed-clock` | TODO: remove `bootargs = "clk_ignore_unused";` | https://github.com/TeamYogaBlade2/linux/issues/2 |
