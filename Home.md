@@ -66,6 +66,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
 | PMIC Wrap          |   S   | `mediatek,mt6589-pwrap` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
+| JPEG Encoder       |   N   | ~~`mediatek,mt6589-jpgenc`~~, `mediatek,mtk-jpgenc`? |
+| JPEG Decoder       |   N   | ~~`mediatek,mt6589-jpgdec`~~, `mediatek,mt2701-jpgdec`? |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
 | eFuse              |   Y   | `mediatek,mt6589-efuse`, `mediatek,mt6572-efuse` | | https://github.com/TeamYogaBlade2/linux/issues/68 |
