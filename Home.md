@@ -55,14 +55,12 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - mfgsys     |   Y   | `mediatek,mt6589-mfgsys` |
 | Clock - vdecsys    |   Y   | `mediatek,mt6589-vdecsys` |
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
-| Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18 |
+| Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | SPI                |  N/A  | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | LED                |   N   | |
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
-| Power Management   |   N   | | System Power Manager, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
-| Poweroff           |   N   | `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
 | PMIC Wrap          |   S   | `mediatek,mt6589-pwrap` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
 | JPEG Encoder       |   N   | ~~`mediatek,mt6589-jpgenc`~~, `mediatek,mtk-jpgenc`? |
@@ -92,7 +90,7 @@ Previous research:
 | feature            | state | driver | info | dev |
 | ------------------ | ----- | ------ | ---- | --- |
 | MFD                |   Y   | `mediatek,mt6320` |
-| Power Controller   | ? (Y) | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` |
+| Power Controller   | ? (Y) | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
 | PMIC Keys          | ? (Y) | `mediatek,mt6320-keys` |
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc`, `mediatek,mt6397-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
