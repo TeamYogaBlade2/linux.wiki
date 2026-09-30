@@ -91,7 +91,7 @@ Previous research:
 | ------------------ | ----- | ------ | ---- | --- |
 | MFD                |   Y   | `mediatek,mt6320` |
 | Power Controller   |   Y   | `mediatek,mt6320-pwrc`, `mediatek,mt6323-pwrc` | `drivers/power/reset/mt6323-poweroff.c` https://github.com/bq/aquaris-5/blob/aquaris-5/mediatek/platform/mt6589/kernel/core/include/mach/mt_rtc_hw.h#L221 |
-| PMIC Keys          | ? (Y) | `mediatek,mt6320-keys` |
+| PMIC Keys          |   Y   | `mediatek,mt6320-keys` |
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc`, `mediatek,mt6397-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
