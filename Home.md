@@ -155,7 +155,7 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 
 | feature               | state | driver | info | dev |
 | --------------------- | ----- | ------ | ---- | --- |
-| Display               |   P   | `simple-framebuffer` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
+| Display               |   P   | `simple-framebuffer` / `boe,hx8896-a01-panel` / `innolux,hx8896-a01-panel` | Simple-framebuffer works. backlight is broken. | https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc/issues/1 |
 | Touchscreen           | Y (U) | `syna,rmi4-i2c` | S7300 (Synaptics ClearPad 7300), RMI4 protocol, i2c-0/0-0038 |
 | Camera - Lens         |   N   | | FM50AF, i2c-1/1-0018 |
 | Camera - Calibration  |   N   | | CAM_CAL_DRV, i2c-1/1-0036 |
