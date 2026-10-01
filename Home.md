@@ -107,6 +107,8 @@ Previous research:
 | eFuse              | ? (Y) | `mediatek,mt6320-efuse` | untested |
 | Thermal            |   N   |
 | Clock              | ? (Y) | `mediatek,mt6320-clk` | untested |
+| Sound              | ? (Y) | `mediatek,mt6320-sound` | untested |
+| ACCDET             | ? (Y) | `mediatek,mt6320-accdet` | untested |
 
 ### MT6628 
 
