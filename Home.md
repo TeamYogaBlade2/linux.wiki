@@ -106,7 +106,7 @@ Previous research:
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
 | AUXADC             | ? (Y) | `mediatek,mt6320-auxadc` | untested |
-| eFuse              | ? (Y) | `mediatek,mt6320-efuse` | untested |
+| eFuse              | N (Y) | `mediatek,mt6320-efuse` | broken driver |
 | Thermal            |   N   |
 | Clock              | ? (Y) | `mediatek,mt6320-clk` | untested |
 | Sound              | ? (Y) | `mediatek,mt6320-sound` | untested |
