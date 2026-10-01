@@ -32,7 +32,9 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Watchdog           | S (U) | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
 | UART DMA           | Y (U) | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
-| Storage (MSDC)     | Y (U) | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| MSDC               | Y (U) | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
+| Raw NAND           | ? (Y) | `mediatek,mt6589-nfc` |
+| NAND ECC           | ? (Y) | `mediatek,mt6589-ecc` |
 | USB 2.0            | Y (U) | `mediatek,mt6589-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   P   | `mediatek,mt6589-tphy` |
 | HSDMA              |   N   | ~~`mediatek,mt6589-hsdma`~~ |
