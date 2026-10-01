@@ -78,6 +78,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | SMI Common         | ? (Y) | `mediatek,mt6589-smi-common` |
 | SMI Larb           | ? (Y) | `mediatek,mt6589-smi-larb` |
 | G2D accelerator    |   N   |
+| Audio              | ? (Y) | `mediatek,mt6589-audio` | untested |
+| Sound - PMIC       | ? (Y) | `mediatek,mt6589-mt6320-sound` | untested |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
