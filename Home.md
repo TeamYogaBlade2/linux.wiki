@@ -74,6 +74,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | PWM                |   Y   | `mediatek,mt6589-pwm`, `mediatek,mt6795-pwm` |
 | Keypad             | Y (U) | `mediatek,mt6589-keypad`, `mediatek,mt6779-keypad` |
 | BLS - PWM          |   Y   | `mediatek,mt6589-disp-pwm` |
+| SMI Common         | ? (Y) | `mediatek,mt6589-smi-common` |
+| SMI Larb           | ? (Y) | `mediatek,mt6589-smi-larb` |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
