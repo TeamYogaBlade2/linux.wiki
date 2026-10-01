@@ -66,8 +66,8 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
 | PMIC Wrap          |   S   | `mediatek,mt6589-pwrap` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
-| JPEG Encoder       |   N   | ~~`mediatek,mt6589-jpgenc`~~, `mediatek,mtk-jpgenc`? |
-| JPEG Decoder       |   N   | ~~`mediatek,mt6589-jpgdec`~~, `mediatek,mt2701-jpgdec`? |
+| JPEG Encoder       |   N   | `mediatek,mt6589-jpgenc`, `mediatek,mtk-jpgenc` |
+| JPEG Decoder       |   N   | `mediatek,mt6589-jpgdec` |
 | Vcodec - Encode    |   N   | |
 | Vcodec - Decode    |   N   | |
 | eFuse              |   Y   | `mediatek,mt6589-efuse`, `mediatek,mt6572-efuse` | | https://github.com/TeamYogaBlade2/linux/issues/68 |
