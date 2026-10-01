@@ -76,6 +76,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | BLS - PWM          |   Y   | `mediatek,mt6589-disp-pwm` |
 | SMI Common         | ? (Y) | `mediatek,mt6589-smi-common` |
 | SMI Larb           | ? (Y) | `mediatek,mt6589-smi-larb` |
+| G2D accelerator    |   N   |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
