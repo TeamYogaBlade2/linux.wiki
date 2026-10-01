@@ -103,7 +103,7 @@ Previous research:
 | Real Time Clock    |   Y   | `mediatek,mt6320-rtc`, `mediatek,mt6397-rtc` |
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
-| AUXADC             |   N   |
+| AUXADC             | ? (Y) | `mediatek,mt6320-auxadc` | untested |
 | eFuse              | ? (Y) | `mediatek,mt6320-efuse` | untested |
 | Thermal            |   N   |
 | Clock              | ? (Y) | `mediatek,mt6320-clk` | untested |
