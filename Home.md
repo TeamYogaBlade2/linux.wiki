@@ -37,7 +37,6 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | NAND ECC           | ? (Y) | `mediatek,mt6589-ecc` |
 | USB 2.0            | Y (U) | `mediatek,mt6589-musb`, `mediatek,mtk-musb` | Based on MUSB, `drivers/usb/musb/mediatek.c` | https://github.com/TeamYogaBlade2/linux/issues/5 |
 | USB PHY            |   P   | `mediatek,mt6589-tphy` |
-| HSDMA ?            |   N   | ~~`mediatek,mt6589-hsdma`~~ |
 | GPU                |   N   | ~~`mediatek,mt6589-gpu`, `img,powervr-sgx544`~~ | PowerVR SGX544 (Core num: 1, rev: 115) |
 | Pinctrl            |   Y   | `mediatek,mt6589-pinctrl` | | https://github.com/TeamYogaBlade2/linux/issues/4 |
 | I²C                | Y (U) | `mediatek,mt6589-i2c` | | https://github.com/TeamYogaBlade2/linux/issues/11 |
@@ -60,7 +59,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Clock - vencsys    |   Y   | `mediatek,mt6589-vencsys` |
 | Power Domains      |   Y   | `mediatek,mt6589-power-controller` | | https://github.com/TeamYogaBlade2/linux/pull/18, `mediatek/platform/mt6589/kernel/core/mt_spm.c` |
 | SPI                |  N/A  | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
-| (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` `mediatek/kernel/drivers/usb20/musbhsdma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
+| (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | LED                |   N   | |
 | Vibrator           |   N   | |
 | IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
