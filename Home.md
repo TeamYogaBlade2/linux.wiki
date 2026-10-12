@@ -31,7 +31,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | GIC                |   U   | `arm,cortex-a7-gic` | Mainline |
 | Watchdog           | S (U) | `mediatek,mt6589-wdt` | Mainline |
 | UART               |   U   | `mediatek,mt6577-uart` | Mainline |
-| UART DMA           | Y (U) | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline |
+| UART DMA           | N (U) | `mediatek,mt6589-uart-dma`, `mediatek,mt6577-uart-dma` | Mainline but broken |
 | MSDC               | Y (U) | `mediatek,mt6589-mmc`, `mediatek,mt8135-mmc` | Works, but slow | https://github.com/TeamYogaBlade2/linux/issues/6 |
 | Raw NAND           | ? (Y) | `mediatek,mt6589-nfc` |
 | NAND ECC           | ? (Y) | `mediatek,mt6589-ecc` |
