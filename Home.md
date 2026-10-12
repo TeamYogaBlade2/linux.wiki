@@ -61,7 +61,6 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | SPI                |  N/A  | `mediatek,mt6589-spi` | Mainline support for MT65xx is available (`drivers/spi/spi-mt65xx.c`) | https://github.com/TeamYogaBlade2/linux/issues/8 |
 | (DMA)              |   N   | | downstream `mediatek/platform/mt6589/kernel/core/mt_dma.c` | https://github.com/TeamYogaBlade2/linux/issues/3 |
 | LED                |   N   | |
-| Vibrator           |   P   | `mediatek,mt6320-vibrator` | TODO: make it generic and bring into blade/v7.1 |
 | IOMMU (M4U)        |   N   | `mediatek,mt6589-m4u` | `drivers/iommu/mtk_iommu_v1.c` |
 | PMIC Wrap          |   S   | `mediatek,mt6589-pwrap` |
 | Display            |   N   | ~~`mediatek,mt6589-dsi`~~ | `drivers/gpu/drm/mediatek/mtk_dsi.c` |
@@ -173,7 +172,8 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 | Fuel Gauge            | P (U) | `ti,bq27541` | mainline, i2c-4 `bq27xxx.yaml` |
 | Battery Charger       | P (U) | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 | USB OTG               |   N   |
-| Battery               | N (U) | `simple-battery` |
+| Battery               | P (U) | `simple-battery` |
+| Vibrator              |   P   | `regulator-haptic` | TODO: bring into blade/v7.1 |
 
 #### b8000-h (Lenovo B8000-H: 60047; Z0AJ)
 
