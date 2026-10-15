@@ -79,7 +79,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Audio              | ? (Y) | `mediatek,mt6589-audio` | untested |
 | Sound - PMIC       | ? (Y) | `mediatek,mt6589-mt6320-sound` | untested |
 | IrDA               |   N   |
-| Built-in Tpd       |   N   | ??? |
+| AUXADC Touchpanel  |   N   | ??? |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
@@ -106,7 +106,7 @@ Previous research:
 | Pinctrl            |   Y   | `mediatek,mt6320-pinctrl` |
 | Regulator          |   Y   | `mediatek,mt6320-regulator` |
 | AUXADC             | ? (Y) | `mediatek,mt6320-auxadc` | untested |
-| eFuse              |   Y  | `mediatek,mt6320-efuse` | broken driver |
+| eFuse              |   Y   | `mediatek,mt6320-efuse` | broken driver |
 | Thermal            |   N   |
 | Clock              | ? (Y) | `mediatek,mt6320-clk` | untested |
 | Sound              | ? (Y) | `mediatek,mt6320-sound` | untested |
@@ -116,15 +116,15 @@ Previous research:
 
 | feature               | state | driver | info | dev |
 | --------------------- | ----- | ------ | ---- | --- |
-| SDIO                  |   N   |
-| UART                  |   N   |
+| SDIO                  |Y (dev)| | 
+| UART                  |Y (dev)|
 | Pinctrl               |   N   |
-| Firmware              |   N   |
+| Firmware              |Y (dev)|
 | (Wireless features)   |   N   |
-| Wi-Fi                 |   N   |
-| FM Radio              |   N   |
-| Bluetooth             |   N   |
-| GPS                   |   N   |
+| Wi-Fi                 |P (dev)|
+| FM Radio              |P (dev)|
+| Bluetooth             |P (dev)|
+| GPS                   |P (dev)|
 | (MISC)                |   N   |
 | Power Save Mode       |   N   |
 | Clock                 |   N   |
@@ -173,7 +173,7 @@ Device Tree : `arch/arm/boot/dts/mediatek/mt6589-lenovo-b8000-f.dts`
 | Battery Charger       | P (U) | `ti,bq24196` | mainline, i2c-6 `bq24190.yaml` |
 | USB OTG               |   N   |
 | Battery               | P (U) | `simple-battery` |
-| Vibrator              |   P   | `regulator-haptic` | TODO: bring into blade/v7.1 |
+| Vibrator              |Y (dev)| `regulator-haptic` | TODO: bring into blade/v7.1 |
 
 #### b8000-h (Lenovo B8000-H: 60047; Z0AJ)
 
