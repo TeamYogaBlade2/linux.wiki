@@ -81,6 +81,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | IrDA               |   N   |
 | AUXADC Touchpanel  |   N   | ??? |
 | cmdq               |   N   |
+| DSP                |   N   | 2x Faraday Technology FD216 ? https://securities.miraeasset.com/bbs/download/2014107.pdf?attachmentId=2014107#page=9 |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
