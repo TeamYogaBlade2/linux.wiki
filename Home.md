@@ -43,7 +43,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Audio              |   N   | | | https://github.com/bq/aquaris-5/tree/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/sound/soc/mediatek |
 | AUXADC             | ? (Y) | `mediatek,mt6589-auxadc` |
 | Thermal            | ? (Y) | `mediatek,mt6589-thermal` |
-| Modem              |   N   | | akku can't test it |
+| Modem              |   N   | | ~~akku can't test it~~ Coprocessor Research |
 | Camera             |   N   | |
 | Suspend            |   N   | |
 | Clock              |   P   | `fixed-clock` | TODO: remove `bootargs = "clk_ignore_unused";` | https://github.com/TeamYogaBlade2/linux/issues/2 |
@@ -80,6 +80,7 @@ config: `arch/arm/configs/lenovo-blade_defconfig`
 | Sound - PMIC       | ? (Y) | `mediatek,mt6589-mt6320-sound` | untested |
 | IrDA               |   N   |
 | AUXADC Touchpanel  |   N   | ??? |
+| cmdq               |   N   |
 
 table items: https://wiki.postmarketos.org/wiki/MediaTek_Helio_P35_(MT6765)#Mainline
 
